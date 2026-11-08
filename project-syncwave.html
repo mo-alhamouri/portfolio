@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SyncWave — Desktop Audio &amp; Video App | Mo Alhamouri</title>
+    <meta name="description" content="Download from YouTube. Trim anything. Split any song.">
+    <link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <style>@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/space-grotesk-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/space-grotesk-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}html,body{margin:0;background:#0a0a0a;color:#fff}</style>
+    <link rel="stylesheet" href="case-study.css">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="noise"></div>
+
+    <nav class="nav" aria-label="Case study">
+        <a href="index.html#work" class="back"><span aria-hidden="true">←</span> Back to portfolio</a>
+        <a href="project-hearfinch.html" class="next">Next project →</a>
+        <div class="progress" id="progress" aria-hidden="true"></div>
+    </nav>
+
+    <main>
+        <header class="hero wrap">
+            <span class="eyebrow">Personal Project · Desktop App · AI-built</span>
+            <h1>SyncWave — Desktop Audio &amp; Video App</h1>
+            <p class="hero-lede">Download from YouTube. Trim anything. Split any song.</p>
+            <p class="hero-about">SyncWave is a free desktop app for Mac and Windows. It saves YouTube videos as MP4 or audio as MP3, cuts exactly the clip you need on a visual waveform, and pulls any song apart into vocals, drums, bass, guitar, piano and more. The Clip Trimmer and Vocal Remover also work right in the browser. I designed and built it from scratch with Claude and host it on GitHub.</p>
+
+            <dl class="glance" aria-label="At a glance">
+                <div class="g g-problem"><dt>Problem</dt><dd>Downloading, trimming and separating audio usually takes three different tools, plus accounts, uploads and ads.</dd></div>
+                <div class="g"><dt>My role</dt><dd>Product Designer and developer</dd></div>
+                <div class="g"><dt>Team</dt><dd>Solo, building with Claude</dd></div>
+                <div class="g"><dt>Timeline</dt><dd>Designed, built and launched in 2026; now on v1.4.0</dd></div>
+                <div class="g g-result"><dt>Result</dt><dd>200 unique visitors since launch</dd></div>
+            </dl>
+
+            <dl class="facts" style="--cols: 3">
+                <div class="fact"><dt>Platform</dt><dd class="v">macOS (Intel + Apple Silicon), Windows, web</dd></div>
+                <div class="fact"><dt>Tools</dt><dd class="v">Claude, FFmpeg, GitHub Pages</dd></div>
+                <div class="fact"><dt>Live site</dt><dd class="v"><a href="https://mo-alhamouri.github.io/SyncWave/" target="_blank" rel="noopener">mo-alhamouri.github.io/SyncWave</a></dd></div>
+            </dl>
+
+            <div class="shot is-zoomable" data-full="images/project-ai/case/syncwave/hero.webp">
+    <img src="images/project-ai/case/syncwave/hero.webp" width="2400" height="1569" fetchpriority="high" alt="SyncWave desktop app">
+    <button class="zoom" type="button">Zoom ⤢</button>
+</div>
+        </header>
+
+        <div class="body wrap">
+            <aside class="toc" aria-label="On this page">
+                <span class="k">On this page</span>
+                <ol>
+                    <li><a href="#why">Why use it?</a></li>
+                    <li><a href="#features">Key Features</a></li>
+                    <li><a href="#just-works">Built to Just Work</a></li>
+                    <li><a href="#results">Results</a></li>
+                </ol>
+            </aside>
+
+            <div class="content">
+                <section class="chapter reveal" id="why" aria-labelledby="h-why">
+                    <span class="ch-num">01 — Why it matters</span>
+                    <h2 id="h-why">Why use it?</h2>
+<div class="rich">
+<p>One app replaces three tools: a YouTube downloader, a clip trimmer and a vocal remover. Everything runs on your computer, so downloads, clips and separated tracks never leave it. There are no accounts and no tracking.</p>
+</div>
+                </section>
+                <section class="chapter reveal" id="features" aria-labelledby="h-features">
+                    <span class="ch-num">02 — Features</span>
+                    <h2 id="h-features">Key Features</h2>
+<div class="features">
+<div class="feature">
+<div class="rich"><h3>YouTube Downloader</h3>
+<p>Paste a link, check the preview, pick a format and download. MP4 video in 1080p or 720p, MP3 audio at 320 kbps, and automatic retries if YouTube blocks a download.</p></div>
+<figure class="shot is-zoomable" data-full="images/project-ai/case/syncwave/downloader.webp">
+    <img src="images/project-ai/case/syncwave/downloader.webp" width="2400" height="1569" loading="lazy" decoding="async" alt="SyncWave YouTube Downloader">
+    <button class="zoom" type="button">Zoom ⤢</button>
+</figure>
+</div>
+<div class="feature">
+<div class="rich"><h3>Clip Trimmer</h3>
+<p>Drop in any audio or video file and cut exactly the part you want on a real waveform, with Start and End handles, a live playhead and fast export with no video re-encoding.</p></div>
+<figure class="shot is-zoomable" data-full="images/project-ai/case/syncwave/trimmer.webp">
+    <img src="images/project-ai/case/syncwave/trimmer.webp" width="2400" height="2178" loading="lazy" decoding="async" alt="SyncWave Clip Trimmer">
+    <button class="zoom" type="button">Zoom ⤢</button>
+</figure>
+</div>
+<div class="feature">
+<div class="rich"><h3>Vocal Remover &amp; Stem Splitter</h3>
+<p>AI splits a song into vocals, drums, bass, guitar, piano and other instruments. Mute and solo tracks while they play in sync, then save one track or your own mix. It uses the graphics chip for up to 4× faster separation.</p></div>
+<figure class="shot is-zoomable" data-full="images/project-ai/case/syncwave/vocal-remover.webp">
+    <img src="images/project-ai/case/syncwave/vocal-remover.webp" width="2400" height="2178" loading="lazy" decoding="async" alt="SyncWave Vocal Remover and Stem Splitter">
+    <button class="zoom" type="button">Zoom ⤢</button>
+</figure>
+</div>
+</div>
+                </section>
+                <section class="chapter reveal" id="just-works" aria-labelledby="h-just-works">
+                    <span class="ch-num">03 — Experience</span>
+                    <h2 id="h-just-works">Built to Just Work</h2>
+<div class="rich">
+<p>Native builds for Intel and Apple Silicon Macs, plus Windows. A one-line installer picks the right version and skips the macOS security pop-ups. SyncWave keeps its download engine and FFmpeg current on every launch and updates itself with one click.</p>
+</div>
+                </section>
+                <section class="chapter reveal" id="results" aria-labelledby="h-results">
+                    <span class="ch-num">04 — Outcome</span>
+                    <h2 id="h-results">Results</h2>
+<div class="rich">
+<p>200 unique visitors since launch.</p>
+<p><em>How we measured: Cloudflare Web Analytics on the SyncWave site.</em></p>
+</div>
+                </section>
+            </div>
+        </div>
+
+        <nav class="footer-nav wrap" aria-label="More projects">
+            <div class="footer-grid">
+                <a class="fn-card" href="index.html#work"><span class="k">← All projects</span><strong>Back to portfolio</strong></a>
+                <a class="fn-card next" href="project-hearfinch.html"><span class="k">Next project →</span><strong>HearFinch — Audio Identification Web App</strong></a>
+            </div>
+        </nav>
+    </main>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size image">
+        <span class="lb-hint">Full resolution · Esc to close</span>
+        <button class="lb-close" type="button" aria-label="Close">✕</button>
+        <img alt="">
+    </div>
+
+    <script src="case-study.js"></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f709beae58524bc5b46bb1f834878e94"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

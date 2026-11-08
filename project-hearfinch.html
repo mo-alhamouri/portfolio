@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HearFinch — Audio Identification Web App | Mo Alhamouri</title>
+    <meta name="description" content="Know what you’re hearing.">
+    <link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <style>@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/space-grotesk-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/space-grotesk-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}html,body{margin:0;background:#0a0a0a;color:#fff}</style>
+    <link rel="stylesheet" href="case-study.css">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="noise"></div>
+
+    <nav class="nav" aria-label="Case study">
+        <a href="index.html#work" class="back"><span aria-hidden="true">←</span> Back to portfolio</a>
+        <a href="project-coit.html" class="next">Next project →</a>
+        <div class="progress" id="progress" aria-hidden="true"></div>
+    </nav>
+
+    <main>
+        <header class="hero wrap">
+            <span class="eyebrow">Personal Project · Web App · AI-built</span>
+            <h1>HearFinch — Audio Identification Web App</h1>
+            <p class="hero-lede">Know what you’re hearing.</p>
+            <p class="hero-about">Press listen and HearFinch tells you what’s playing: a song, movie, show, podcast or ad. When nothing matches, it gives a clearly labelled best guess. I designed and built it from scratch with Claude and host it on GitHub Pages, with a Cloudflare Worker behind it.</p>
+
+            <dl class="glance" aria-label="At a glance">
+                <div class="g g-problem"><dt>Problem</dt><dd>Song-ID apps only know music; there’s no simple way to find out which movie, show, podcast or ad you’re hearing.</dd></div>
+                <div class="g"><dt>My role</dt><dd>Product Designer and developer</dd></div>
+                <div class="g"><dt>Team</dt><dd>Solo, building with Claude</dd></div>
+                <div class="g"><dt>Timeline</dt><dd>Designed, built and launched in 2026</dd></div>
+                <div class="g g-result"><dt>Result</dt><dd>400 unique visitors since launch</dd></div>
+            </dl>
+
+            <dl class="facts" style="--cols: 3">
+                <div class="fact"><dt>Platform</dt><dd class="v">Web (desktop and mobile)</dd></div>
+                <div class="fact"><dt>Tools</dt><dd class="v">Claude, GitHub Pages, Cloudflare Workers</dd></div>
+                <div class="fact"><dt>Live site</dt><dd class="v"><a href="https://mo-alhamouri.github.io/hearfinch/" target="_blank" rel="noopener">mo-alhamouri.github.io/hearfinch</a></dd></div>
+            </dl>
+
+            <div class="shot is-zoomable" data-full="images/project-ai/case/hearfinch/hero.webp">
+    <img src="images/project-ai/case/hearfinch/hero.webp" width="2400" height="1500" fetchpriority="high" alt="HearFinch listen screen on desktop">
+    <button class="zoom" type="button">Zoom ⤢</button>
+</div>
+        </header>
+
+        <div class="body wrap">
+            <aside class="toc" aria-label="On this page">
+                <span class="k">On this page</span>
+                <ol>
+                    <li><a href="#why">Why use it?</a></li>
+                    <li><a href="#privacy">Private by Design</a></li>
+                    <li><a href="#mobile">Built for Mobile</a></li>
+                    <li><a href="#results">Results</a></li>
+                </ol>
+            </aside>
+
+            <div class="content">
+                <section class="chapter reveal" id="why" aria-labelledby="h-why">
+                    <span class="ch-num">01 — Why it matters</span>
+                    <h2 id="h-why">Why use it?</h2>
+<div class="rich">
+<p>One button covers five kinds of audio: songs, movies, shows, podcasts and ads. Each kind has its own colour and icon, so results are easy to read at a glance.</p>
+</div>
+                </section>
+                <section class="chapter reveal" id="privacy" aria-labelledby="h-privacy">
+                    <span class="ch-num">02 — Experience</span>
+                    <h2 id="h-privacy">Private by Design</h2>
+<div class="rich">
+<p>HearFinch only listens after you press the button. The clip is used to find a match and isn’t stored, and your finds are saved in your browser only.</p>
+</div>
+                </section>
+                <section class="chapter reveal" id="mobile" aria-labelledby="h-mobile">
+                    <span class="ch-num">03 — Design</span>
+                    <h2 id="h-mobile">Built for Mobile</h2>
+<div class="rich">
+<p>The layout moves to a single column on phones, with the navigation as a four-tab bar, 44px touch targets and reduced-motion support.</p>
+</div>
+<figure class="shot is-zoomable" data-full="images/project-ai/case/hearfinch/mobile.webp" style="max-width:390px;margin-inline:auto">
+    <img src="images/project-ai/case/hearfinch/mobile.webp" width="780" height="1688" loading="lazy" decoding="async" alt="HearFinch on a phone">
+    <button class="zoom" type="button">Zoom ⤢</button>
+</figure>
+                </section>
+                <section class="chapter reveal" id="results" aria-labelledby="h-results">
+                    <span class="ch-num">04 — Outcome</span>
+                    <h2 id="h-results">Results</h2>
+<div class="rich">
+<p>400 unique visitors since launch.</p>
+<p><em>How we measured: Cloudflare Web Analytics on the HearFinch site.</em></p>
+</div>
+                </section>
+            </div>
+        </div>
+
+        <nav class="footer-nav wrap" aria-label="More projects">
+            <div class="footer-grid">
+                <a class="fn-card" href="index.html#work"><span class="k">← All projects</span><strong>Back to portfolio</strong></a>
+                <a class="fn-card next" href="project-coit.html"><span class="k">Next project →</span><strong>COIT — coit.com Website Redesign</strong></a>
+            </div>
+        </nav>
+    </main>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size image">
+        <span class="lb-hint">Full resolution · Esc to close</span>
+        <button class="lb-close" type="button" aria-label="Close">✕</button>
+        <img alt="">
+    </div>
+
+    <script src="case-study.js"></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f709beae58524bc5b46bb1f834878e94"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

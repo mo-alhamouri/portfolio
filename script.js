@@ -108,7 +108,7 @@ window.addEventListener('scroll', () => {
 // Project filter: hides non-matching cards; featured cards join the main grid when filtering
 (function () {
     const chips = document.querySelectorAll('#work .industry-chip');
-    const cards = document.querySelectorAll('#work .pcard');
+    const cards = document.querySelectorAll('#featuredGrid .pcard, #projectGrid .pcard');
     const featuredGrid = document.getElementById('featuredGrid');
     if (!featuredGrid) return;
     const empty = document.getElementById('emptyNote');

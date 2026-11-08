@@ -899,3 +899,13 @@ figcaption { padding: 14px 18px; font-size: 13px; color: var(--faint); border-to
 .chapter .dp-win .dp-f.is-err { color: var(--dp-red); }
 .chapter .dp-win h3 { font-size: 22px; color: var(--dp-navy); }
 .chapter .dp-win h4 { color: var(--dp-navy); }
+
+/* Results stat card (personal projects, 2026-11-07) */
+.stat-card { position: relative; overflow: hidden; display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 28px 40px; margin: 8px 0 20px; padding: 36px 40px; border: 1px solid var(--line); border-radius: 20px; background: radial-gradient(120% 140% at 0% 0%, rgba(0,255,136,0.10), transparent 55%), radial-gradient(120% 140% at 100% 100%, rgba(136,0,255,0.12), transparent 55%), var(--panel); }
+.stat-card::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: linear-gradient(var(--accent-green), var(--accent-purple)); }
+.stat-card .stat-num { font-size: clamp(56px, 8vw, 96px); font-weight: 700; line-height: 1; letter-spacing: -0.04em; background: linear-gradient(135deg, #fff 20%, var(--accent-green)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.stat-card .stat-label { font-size: 1.25rem; font-weight: 600; margin: 0 0 6px; }
+.stat-card .stat-sub { color: var(--muted); margin: 0; }
+.stat-card .stat-meta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px 20px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--faint); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
+.stat-card .stat-meta span::before { content: "● "; color: var(--accent-green); }
+@media (max-width: 640px) { .stat-card { grid-template-columns: 1fr; padding: 28px 24px; gap: 12px; } }
